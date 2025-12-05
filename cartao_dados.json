@@ -1,0 +1,435 @@
+{
+  "versao": "3.0",
+  "data_modificacao": "2025-11-13T18:30:29.774268",
+  "cartoes": {
+    "Bradesco": {
+      "despesas": [
+        {
+          "item": "Ar",
+          "parcelas": "3/3",
+          "valor": 145.58,
+          "valores_mensais": {
+            "OUTUBRO/2025": 145.58,
+            "NOVEMBRO/2025": 145.58,
+            "DEZEMBRO/2025": 145.58
+          }
+        },
+        {
+          "item": "Azul",
+          "parcelas": "5/10",
+          "valor": 243.74,
+          "valores_mensais": {
+            "AGOSTO/2025": 243.74,
+            "SETEMBRO/2025": 243.74,
+            "OUTUBRO/2025": 243.74,
+            "NOVEMBRO/2025": 243.74,
+            "DEZEMBRO/2025": 243.74
+          }
+        },
+        {
+          "item": "Bicicleta",
+          "parcelas": "9/10",
+          "valor": 197.57,
+          "valores_mensais": {
+            "FEVEREIRO/2025": 197.57,
+            "MARÇO/2025": 197.57,
+            "ABRIL/2025": 197.57,
+            "MAIO/2025": 197.57,
+            "JUNHO/2025": 197.57,
+            "JULHO/2025": 197.57,
+            "AGOSTO/2025": 197.57,
+            "SETEMBRO/2025": 197.57,
+            "OUTUBRO/2025": 197.57,
+            "NOVEMBRO/2025": 197.57
+          }
+        },
+        {
+          "item": "GoPro",
+          "parcelas": "1/3",
+          "valor": 459.99,
+          "valores_mensais": {
+            "AGOSTO/2025": 459.99
+          }
+        },
+        {
+          "item": "Iberia",
+          "parcelas": "5/10",
+          "valor": 488.53,
+          "valores_mensais": {
+            "JUNHO/2025": 488.53,
+            "JULHO/2025": 488.53,
+            "AGOSTO/2025": 488.53,
+            "SETEMBRO/2025": 488.53,
+            "OUTUBRO/2025": 488.53,
+            "NOVEMBRO/2025": 488.53,
+            "DEZEMBRO/2025": 488.53,
+            "JANEIRO/2026": 488.53,
+            "FEVEREIRO/2026": 488.53,
+            "MARÇO/2026": 488.53
+          }
+        },
+        {
+          "item": "Livelo",
+          "parcelas": "10/10",
+          "valor": 128.26,
+          "valores_mensais": {
+            "JANEIRO/2025": 128.26,
+            "FEVEREIRO/2025": 128.26,
+            "MARÇO/2025": 128.26,
+            "ABRIL/2025": 128.26,
+            "MAIO/2025": 128.26,
+            "JUNHO/2025": 128.26,
+            "JULHO/2025": 128.26,
+            "AGOSTO/2025": 128.26,
+            "SETEMBRO/2025": 128.26,
+            "OUTUBRO/2025": 128.26
+          }
+        },
+        {
+          "item": "PetLove",
+          "parcelas": "3/3",
+          "valor": 153.72,
+          "valores_mensais": {
+            "SETEMBRO/2025": 153.72,
+            "OUTUBRO/2025": 153.72,
+            "NOVEMBRO/2025": 153.72
+          }
+        },
+        {
+          "item": "Pirulito",
+          "parcelas": "2/3",
+          "valor": 492.73,
+          "valores_mensais": {
+            "SETEMBRO/2025": 492.73,
+            "OUTUBRO/2025": 492.73,
+            "NOVEMBRO/2025": 492.73
+          }
+        },
+        {
+          "item": "Pneus",
+          "parcelas": "6/6",
+          "valor": 573.33,
+          "valores_mensais": {
+            "MAIO/2025": 573.33,
+            "JUNHO/2025": 573.33,
+            "JULHO/2025": 573.33,
+            "AGOSTO/2025": 573.33,
+            "SETEMBRO/2025": 573.33,
+            "OUTUBRO/2025": 573.33
+          }
+        },
+        {
+          "item": "Rádio",
+          "parcelas": "1/4",
+          "valor": 82.45,
+          "valores_mensais": {
+            "AGOSTO/2025": 82.45,
+            "SETEMBRO/2025": 82.45,
+            "OUTUBRO/2025": 82.45,
+            "NOVEMBRO/2025": 82.45
+          }
+        },
+        {
+          "item": "Saco",
+          "parcelas": "2/2",
+          "valor": 49.95,
+          "valores_mensais": {
+            "AGOSTO/2025": 49.95,
+            "SETEMBRO/2025": 49.95
+          }
+        },
+        {
+          "item": "Shein",
+          "parcelas": "5/5",
+          "valor": 157.58,
+          "valores_mensais": {
+            "AGOSTO/2025": 157.58,
+            "SETEMBRO/2025": 157.58,
+            "OUTUBRO/2025": 51.64,
+            "NOVEMBRO/2025": 51.64,
+            "DEZEMBRO/2025": 51.64
+          }
+        },
+        {
+          "item": "iFood",
+          "parcelas": "2/2",
+          "valor": 70.0,
+          "valores_mensais": {
+            "SETEMBRO/2025": 70.0,
+            "OUTUBRO/2025": 70.0
+          }
+        },
+        {
+          "item": "Ótica",
+          "parcelas": "6/6",
+          "valor": 166.67,
+          "valores_mensais": {
+            "MAIO/2025": 166.67,
+            "JUNHO/2025": 166.67,
+            "JULHO/2025": 166.67,
+            "AGOSTO/2025": 166.67,
+            "SETEMBRO/2025": 166.67,
+            "OUTUBRO/2025": 166.67
+          }
+        },
+        {
+          "item": "Ali",
+          "parcelas": "1/10",
+          "valor": 148.02,
+          "valores_mensais": {
+            "AGOSTO/2025": 148.02,
+            "SETEMBRO/2025": 148.02,
+            "OUTUBRO/2025": 148.02,
+            "NOVEMBRO/2025": 148.02,
+            "DEZEMBRO/2025": 148.02,
+            "JANEIRO/2026": 148.02,
+            "FEVEREIRO/2026": 148.02,
+            "MARÇO/2026": 148.02,
+            "ABRIL/2026": 148.02,
+            "MAIO/2026": 148.02
+          }
+        },
+        {
+          "item": "Ali",
+          "parcelas": "6/10",
+          "valor": 56.61,
+          "valores_mensais": {
+            "AGOSTO/2025": 56.61,
+            "SETEMBRO/2025": 56.61,
+            "OUTUBRO/2025": 56.61,
+            "NOVEMBRO/2025": 56.61,
+            "DEZEMBRO/2025": 56.61,
+            "JANEIRO/2026": 56.61,
+            "FEVEREIRO/2026": 56.61,
+            "MARÇO/2026": 56.61,
+            "ABRIL/2026": 56.61,
+            "MAIO/2026": 56.61
+          }
+        },
+        {
+          "item": "Ali",
+          "parcelas": "6/8",
+          "valor": 184.59,
+          "valores_mensais": {
+            "AGOSTO/2025": 184.59,
+            "SETEMBRO/2025": 184.59,
+            "OUTUBRO/2025": 184.59,
+            "NOVEMBRO/2025": 184.59,
+            "DEZEMBRO/2025": 184.59,
+            "JANEIRO/2026": 184.59,
+            "FEVEREIRO/2026": 184.59,
+            "MARÇO/2026": 184.59
+          }
+        },
+        {
+          "item": "Shein",
+          "parcelas": "1/3",
+          "valor": 51.64,
+          "valores_mensais": {
+            "OUTUBRO/2025": 51.64,
+            "NOVEMBRO/2025": 51.64,
+            "DEZEMBRO/2025": 51.64
+          }
+        },
+        {
+          "item": "IFD*TORRE E CIA RIO DE",
+          "parcelas": "2/2",
+          "valor": 34.99,
+          "valores_mensais": {
+            "NOVEMBRO/2025": 34.99
+          }
+        },
+        {
+          "item": "Retentor",
+          "parcelas": "1/2",
+          "valor": 129.45,
+          "valores_mensais": {
+            "DEZEMBRO/2025": 129.45,
+            "JANEIRO/2026": 129.45
+          }
+        }
+      ],
+      "meses": [
+        "JANEIRO/2025",
+        "FEVEREIRO/2025",
+        "MARÇO/2025",
+        "ABRIL/2025",
+        "MAIO/2025",
+        "JUNHO/2025",
+        "JULHO/2025",
+        "AGOSTO/2025",
+        "SETEMBRO/2025",
+        "OUTUBRO/2025",
+        "NOVEMBRO/2025",
+        "DEZEMBRO/2025",
+        "JANEIRO/2026",
+        "FEVEREIRO/2026",
+        "MARÇO/2026",
+        "ABRIL/2026",
+        "MAIO/2026",
+        "JUNHO/2026",
+        "JULHO/2026",
+        "AGOSTO/2026",
+        "SETEMBRO/2026",
+        "OUTUBRO/2026"
+      ]
+    },
+    "XP": {
+      "despesas": [],
+      "meses": [
+        "JANEIRO/2025",
+        "FEVEREIRO/2025",
+        "MARÇO/2025",
+        "ABRIL/2025",
+        "MAIO/2025",
+        "JUNHO/2025",
+        "JULHO/2025",
+        "AGOSTO/2025",
+        "SETEMBRO/2025",
+        "OUTUBRO/2025",
+        "NOVEMBRO/2025",
+        "DEZEMBRO/2025"
+      ]
+    },
+    "MercadoPago": {
+      "despesas": [
+        {
+          "item": "MERCADOLIVRE*EQUIPAMOTO R$",
+          "parcelas": "9/18",
+          "valor": 84.91,
+          "valores_mensais": {
+            "MARÇO/2025": 84.91,
+            "ABRIL/2025": 84.91,
+            "MAIO/2025": 84.91,
+            "JUNHO/2025": 84.91,
+            "JULHO/2025": 84.91,
+            "AGOSTO/2025": 84.91,
+            "SETEMBRO/2025": 84.91,
+            "OUTUBRO/2025": 84.91,
+            "NOVEMBRO/2025": 84.91,
+            "DEZEMBRO/2025": 84.91,
+            "JANEIRO/2026": 84.91,
+            "FEVEREIRO/2026": 84.91,
+            "MARÇO/2026": 84.91,
+            "ABRIL/2026": 84.91,
+            "MAIO/2026": 84.91,
+            "JUNHO/2026": 84.91,
+            "JULHO/2026": 84.91,
+            "AGOSTO/2026": 84.91
+          }
+        },
+        {
+          "item": "AdaptaOrg R$",
+          "parcelas": "7/12",
+          "valor": 99.0,
+          "valores_mensais": {
+            "MAIO/2025": 99.0,
+            "JUNHO/2025": 99.0,
+            "JULHO/2025": 99.0,
+            "AGOSTO/2025": 99.0,
+            "SETEMBRO/2025": 99.0,
+            "OUTUBRO/2025": 99.0,
+            "NOVEMBRO/2025": 99.0,
+            "DEZEMBRO/2025": 99.0,
+            "JANEIRO/2026": 99.0,
+            "FEVEREIRO/2026": 99.0,
+            "MARÇO/2026": 99.0,
+            "ABRIL/2026": 99.0
+          }
+        },
+        {
+          "item": "MERCADOPAGO*KACULAAUTOPEC R$",
+          "parcelas": "7/7",
+          "valor": 30.78,
+          "valores_mensais": {
+            "MAIO/2025": 30.78,
+            "JUNHO/2025": 30.78,
+            "JULHO/2025": 30.78,
+            "AGOSTO/2025": 30.78,
+            "SETEMBRO/2025": 30.78,
+            "OUTUBRO/2025": 30.78,
+            "NOVEMBRO/2025": 30.78
+          }
+        },
+        {
+          "item": "MERCADOLIVRE*USETATICO R$",
+          "parcelas": "2/3",
+          "valor": 197.4,
+          "valores_mensais": {
+            "OUTUBRO/2025": 197.4,
+            "NOVEMBRO/2025": 197.4,
+            "DEZEMBRO/2025": 197.4
+          }
+        },
+        {
+          "item": "DL *Alipay Alipay Bras R$",
+          "parcelas": "10/10",
+          "valor": 5.82,
+          "valores_mensais": {
+            "FEVEREIRO/2025": 5.82,
+            "MARÇO/2025": 5.82,
+            "ABRIL/2025": 5.82,
+            "MAIO/2025": 5.82,
+            "JUNHO/2025": 5.82,
+            "JULHO/2025": 5.82,
+            "AGOSTO/2025": 5.82,
+            "SETEMBRO/2025": 5.82,
+            "OUTUBRO/2025": 5.82,
+            "NOVEMBRO/2025": 5.82
+          }
+        },
+        {
+          "item": "MERCADOLIVRE*3PRODUTOS R$",
+          "parcelas": "1/2",
+          "valor": 10.82,
+          "valores_mensais": {
+            "NOVEMBRO/2025": 10.82,
+            "DEZEMBRO/2025": 10.82
+          }
+        },
+        {
+          "item": "MERCADOLIVRE*3PRODUTOS R$",
+          "parcelas": "1/3",
+          "valor": 22.38,
+          "valores_mensais": {
+            "NOVEMBRO/2025": 22.38,
+            "DEZEMBRO/2025": 22.38,
+            "JANEIRO/2026": 22.38
+          }
+        },
+        {
+          "item": "MERCADOLIVRE*MERCADOLIVRE R$",
+          "parcelas": "1/2",
+          "valor": 69.06,
+          "valores_mensais": {
+            "NOVEMBRO/2025": 69.06,
+            "DEZEMBRO/2025": 69.06
+          }
+        }
+      ],
+      "meses": [
+        "JANEIRO/2025",
+        "FEVEREIRO/2025",
+        "MARÇO/2025",
+        "ABRIL/2025",
+        "MAIO/2025",
+        "JUNHO/2025",
+        "JULHO/2025",
+        "AGOSTO/2025",
+        "SETEMBRO/2025",
+        "OUTUBRO/2025",
+        "NOVEMBRO/2025",
+        "DEZEMBRO/2025",
+        "JANEIRO/2026",
+        "FEVEREIRO/2026",
+        "MARÇO/2026",
+        "ABRIL/2026",
+        "MAIO/2026",
+        "JUNHO/2026",
+        "JULHO/2026",
+        "AGOSTO/2026"
+      ]
+    }
+  },
+  "cores": {}
+}

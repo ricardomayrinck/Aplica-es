@@ -1,0 +1,20 @@
+{
+  "faturas": {
+    "NOVEMBRO/2025_2025": "?",
+    "OUTUBRO/2025_2025": 6079.0,
+    "DEZEMBRO/2025_2025": "?"
+  },
+  "faturas_por_cartao": {
+    "MercadoPago": {
+      "NOVEMBRO/2025_2025": 747.09,
+      "DEZEMBRO/2025_2025": 747.09
+    },
+    "Bradesco": {
+      "NOVEMBRO/2025_2025": "?",
+      "DEZEMBRO/2025_2025": "?"
+    },
+    "XP": {
+      "NOVEMBRO/2025_2025": "?"
+    }
+  }
+}

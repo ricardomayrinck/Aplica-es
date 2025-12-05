@@ -1,0 +1,33 @@
+{
+  "2025-11-14": {
+    "titulo": "💡 Dica Financeira do Dia",
+    "conteudo": "🚗 Transporte próprio tem custos ocultos: IPVA, seguro, combustível, manutenção.",
+    "data": "2025-11-14",
+    "tipo": "educativa",
+    "extras": {
+      "dolar": "R$ 5.30",
+      "euro": "R$ 6.15",
+      "bitcoin": "R$ 503,162",
+      "selic": "15.00%",
+      "inflacao_mes": "0.09% a.m."
+    }
+  },
+  "2025-11-23": {
+    "titulo": "📚 Você Sabia?",
+    "conteudo": "🏦 Fato: A poupança brasileira rende menos que a inflação em muitos anos.",
+    "data": "2025-11-23",
+    "tipo": "fato",
+    "extras": {
+      "dolar": "R$ 5.40 🔺",
+      "dolar_variacao": 1.316602,
+      "euro": "R$ 6.11 🔻",
+      "euro_variacao": -1.863983,
+      "bitcoin": "R$ 474,110 🔺",
+      "bitcoin_variacao": 3.33,
+      "dow_jones": "42.550 ➡️",
+      "ibovespa": "125.800 ➡️",
+      "selic": "15.00%",
+      "inflacao_mes": "0.09% a.m."
+    }
+  }
+}

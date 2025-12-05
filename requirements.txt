@@ -1,0 +1,21 @@
+# Core GUI
+tk>=0.0.1
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+pdfplumber>=0.9.0
+pillow>=9.0.0
+
+# Data Handling
+openpyxl>=3.10.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Optional: OCR (se usar importação de recibos)
+# pytesseract>=0.3.10
+# pillow>=9.0.0
